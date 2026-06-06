@@ -1,0 +1,6 @@
+{
+  "name": "Subtitle to Speech",
+  "description": "Convert your SRT subtitles or plain text into realistic AI speech and download as MP3/WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
